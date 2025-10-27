@@ -1,0 +1,120 @@
+/* =====================================
+   STYLE GLOBAL UNTUK CAR PROJECT
+   ===================================== */
+
+/* Body utama */
+body {
+  background: linear-gradient(135deg, #eaf4ff, #ffffff);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Judul utama */
+h1 {
+  color: #0d6efd;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+/* Subjudul navigasi demo */
+h3 a {
+  color: #0d6efd;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+h3 a:hover {
+  text-decoration: underline;
+  color: #084298;
+}
+
+/* Section heading */
+h4 {
+  margin-top: 30px;
+  font-weight: 600;
+  color: #343a40;
+}
+
+/* Container utama */
+.container-fluid {
+  padding: 30px;
+}
+
+/* Form styling */
+form {
+  margin-top: 15px;
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+  font-weight: 500;
+}
+
+form .form-control {
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ced4da;
+}
+
+form .btn {
+  border-radius: 6px;
+  padding: 8px 16px;
+}
+
+/* Tabel data */
+table {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+table th {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+}
+
+table td {
+  vertical-align: middle;
+}
+
+/* Alert hasil pencarian */
+.alert {
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  text-align: center;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  h3 {
+    font-size: 16px;
+  }
+
+  form {
+    padding: 15px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}

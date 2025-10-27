@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>{{appType}} | Car Project</title>
+
+    <meta name="description" content="Example Monolith">
+    <meta name="author" content="@hepidad">
+
+    <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../static/css/style.css" rel="stylesheet">
+
+  </head>
+  <body>
+
+  <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <h1>Monolith | Car Project</h1>
+                <h3>Demo:
+                        <a href="{{url_for('createcar')}}">Create</a>
+                        /
+                        <a href="{{url_for('readcar')}}">Read</a>
+                        /
+                        <a href="{{url_for('updatecar')}}">Update</a>
+                        /
+                        <a href="{{url_for('deletecar')}}">Delete</a>
+                        /
+                        <a href="{{url_for('searchcar')}}">Search</a>
+                </h3> 
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12">
+                <h4>Search Car Data</h4>
+                <form method="POST" action="{{ url_for('searchcar') }}" class="form-inline mb-3">
+                    <input type="text" name="keyword" class="form-control" placeholder="Masukkan nama, brand, atau model" value="{{ keyword }}">
+                    <button type="submit" class="btn btn-primary">Cari</button>
+                </form>
+
+                <!-- ✅ Tampilkan hasil pencarian -->
+                {% if rows %}
+                <table class="table table-bordered table-striped">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Nama Mobil</th>
+                            <th>Brand</th>
+                            <th>Model</th>
+                            <th>Harga</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for r in rows %}
+                        <tr>
+                            <td>{{ r.carname }}</td>
+                            <td>{{ r.carbrand }}</td>
+                            <td>{{ r.carmodel }}</td>
+                            <td>{{ r.carprice }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+                {% elif keyword %}
+                <div class="alert alert-warning">Tidak ditemukan hasil untuk "{{ keyword }}"</div>
+                {% endif %}
+            </div>
+            
+        </div>
+  </div>
+  </body>
+</html>

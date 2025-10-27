@@ -1,0 +1,51 @@
+{% include 'header.html' %}
+  <body>
+  <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <h1>{{appType}} | Car Project</h1>
+                <h3>Demo:
+                        <a href="{{url_for('createcar')}}">Create</a>
+                        /
+                        <a href="{{url_for('readcar')}}">Read</a>
+                        /
+                        <a href="{{url_for('updatecar')}}">Update</a>
+                        /
+                        <a href="{{url_for('deletecar')}}">Delete</a>
+                        /
+                        <a href="{{url_for('searchcar')}}">Search</a>
+                </h3> 
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12">
+                <h4>Update Car Data</h4>
+                <form method="POST" action="{{ url_for('updatecar') }}">
+                    <div class="form-group">
+                        <label>Nama Mobil (yang ingin diupdate):</label>
+                        <input type="text" name="carName" class="form-control" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Brand Baru:</label>
+                        <input type="text" name="carBrand" class="form-control">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Model Baru:</label>
+                        <input type="text" name="carModel" class="form-control">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Harga Baru:</label>
+                        <input type="text" name="carPrice" class="form-control">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary mt-2">Update Data</button>
+                </form>
+            </div>
+            
+        </div>
+  </div>
+  </body>
+{% include 'footer.html' %}
